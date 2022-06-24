@@ -17,5 +17,5 @@ store = {
             user: {userData of whoever uploaded image},
             optionalOrderedList: []
         },
-    allImages: [array of images for the splash page potentially, or all images for a specific album]
+    allImages: [array of images for the splash page potentially]
 }
