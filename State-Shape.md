@@ -1,3 +1,4 @@
+```
 store = {
     session: {},
     userAlbums: {
