@@ -12,7 +12,7 @@ store = {
             },
             optionalOrderedList: []
         },
-    singleImage: { //optional
+    singleImage: {
             imageData,
             user: {userData of whoever uploaded image},
             optionalOrderedList: []
